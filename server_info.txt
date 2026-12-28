@@ -1,0 +1,9 @@
+
+# SERVER INFO ...
+
+OS: Ubuntu Server 24.04
+RAM: 8GB 
+CPU: 4 Cores
+IP: 192.168.10.10
+
+
