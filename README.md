@@ -16,4 +16,5 @@ This project contains documentations about a linux Server.
 
    - IP address: 192.168.10.10
 
+   Updated directly from GitHub
 
